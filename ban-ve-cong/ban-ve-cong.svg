@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2950" height="1840" viewBox="0 0 2950 1840">
+<defs><marker id="t" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="12" markerHeight="12" orient="auto"><line x1="1" y1="9" x2="9" y2="1" stroke="#0a3d91" stroke-width="1.6"/></marker><linearGradient id="col" x1="0" x2="1"><stop offset="0" stop-color="#d7261e"/><stop offset=".45" stop-color="#f0682a"/><stop offset=".5" stop-color="#ffd400"/><stop offset=".55" stop-color="#f0682a"/><stop offset="1" stop-color="#d7261e"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#eef1f6" stroke-width="1"/></pattern><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#777" stroke-width="1"/></pattern></defs>
+<rect width="2950" height="1840" fill="#fff"/><rect width="2950" height="1840" fill="url(#grid)"/>
+<rect x="20" y="20" width="2910" height="1800" fill="none" stroke="#111" stroke-width="4"/>
+<rect x="32" y="32" width="2886" height="1776" fill="none" stroke="#111" stroke-width="1"/>
+<text x="1475.0" y="92.0" font-family="DejaVu Sans" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">BẢN VẼ CỔNG KHU TRƯNG BÀY SÁNG KIẾN, CẢI TIẾN, MÔ HÌNH HỌC CỤ HUẤN LUYỆN</text>
+<text x="1475.0" y="128.0" font-family="DejaVu Sans" font-size="18" text-anchor="middle" fill="#555" font-weight="normal">Kích thước theo ước lượng từ ảnh hiện trạng · Đơn vị: mm</text>
+<line x1="255.0" y1="1200" x2="1335.0" y2="1200" stroke="#111" stroke-width="2.5"/>
+<rect x="255.0" y="1200" width="1080.0" height="14" fill="url(#hatch)"/>
+<rect x="480.0" y="1195.5" width="630.0" height="4.5" fill="#3aa64a"/>
+<polygon points="480.0,1140.0 480.0,652.5 390.0,667.5 389.9,684.0 389.6,708.0 389.1,732.0 388.3,756.0 387.2,780.0 385.8,804.0 384.0,828.0 382.0,852.0 379.6,876.0 376.9,900.0 373.9,924.0 370.5,948.0 366.7,972.0 362.6,996.0 358.1,1020.0 353.3,1044.0 348.0,1068.0 342.4,1092.0 336.4,1116.0 330.0,1140.0" fill="url(#col)" stroke="#1f6fd1" stroke-width="5" stroke-linejoin="round"/>
+<path d="M397.5,672.0 Q435.0,702.0 472.5,697.5" fill="none" stroke="#f6a94a" stroke-width="3"/>
+<text x="438.0" y="764.5" font-family="DejaVu Sans" font-size="62" text-anchor="middle" fill="#ffd400" font-weight="bold">☭</text>
+<ellipse cx="431.8426221989714" cy="832.5" rx="46.5" ry="24.0" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="431.8" y="837.5" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" fill="#ffd400" font-weight="bold">TRUNG THÀNH</text>
+<ellipse cx="427.53931112514346" cy="915.0" rx="46.5" ry="24.0" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="427.5" y="920.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">ĐOÀN KẾT</text>
+<ellipse cx="421.1773012789078" cy="997.5" rx="46.5" ry="24.0" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="421.2" y="1002.5" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">TỰ LỰC</text>
+<circle cx="348.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="348.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="363.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="363.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="378.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="378.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="393.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="393.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="408.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="408.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="423.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="423.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="438.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="438.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="453.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="453.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="468.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="468.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<rect x="330" y="1140.0" width="150.0" height="60.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="335.0" y="1150.0" width="40" height="40" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="355.0,1153.0 361.0,1164.0 372.0,1170.0 361.0,1176.0 355.0,1187.0 349.0,1176.0 338.0,1170.0 349.0,1164.0" fill="#e5338a"/>
+<circle cx="355.0" cy="1170.0" r="4" fill="#fff"/>
+<rect x="385.0" y="1150.0" width="40" height="40" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="405.0,1153.0 411.0,1164.0 422.0,1170.0 411.0,1176.0 405.0,1187.0 399.0,1176.0 388.0,1170.0 399.0,1164.0" fill="#e5338a"/>
+<circle cx="405.0" cy="1170.0" r="4" fill="#fff"/>
+<rect x="435.0" y="1150.0" width="40" height="40" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="455.0,1153.0 461.0,1164.0 472.0,1170.0 461.0,1176.0 455.0,1187.0 449.0,1176.0 438.0,1170.0 449.0,1164.0" fill="#e5338a"/>
+<circle cx="455.0" cy="1170.0" r="4" fill="#fff"/>
+<polygon points="1110.0,1140.0 1110.0,652.5 1200.0,667.5 1200.1,684.0 1200.4,708.0 1200.9,732.0 1201.7,756.0 1202.8,780.0 1204.2,804.0 1206.0,828.0 1208.0,852.0 1210.4,876.0 1213.1,900.0 1216.1,924.0 1219.5,948.0 1223.3,972.0 1227.4,996.0 1231.9,1020.0 1236.7,1044.0 1242.0,1068.0 1247.6,1092.0 1253.6,1116.0 1260.0,1140.0" fill="url(#col)" stroke="#1f6fd1" stroke-width="5" stroke-linejoin="round"/>
+<path d="M1192.5,672.0 Q1155.0,702.0 1117.5,697.5" fill="none" stroke="#f6a94a" stroke-width="3"/>
+<text x="1152.0" y="766.5" font-family="DejaVu Sans" font-size="70" text-anchor="middle" fill="#ffd400" font-weight="normal">★</text>
+<ellipse cx="1158.1573778010286" cy="832.5" rx="46.5" ry="24.0" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="1158.2" y="837.5" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">SÁNG TẠO</text>
+<ellipse cx="1162.4606888748567" cy="915.0" rx="46.5" ry="24.0" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="1162.5" y="920.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">TINH NHUỆ</text>
+<ellipse cx="1168.8226987210924" cy="997.5" rx="46.5" ry="24.0" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="1168.8" y="1002.5" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" fill="#ffd400" font-weight="bold">QUYẾT THẮNG</text>
+<circle cx="1242.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1242.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="1227.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1227.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="1212.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1212.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="1197.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1197.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="1182.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1182.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="1167.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1167.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="1152.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1152.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<circle cx="1137.0" cy="1104.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1137.0" cy="1104.0" r="4" fill="#4a2b0b"/>
+<circle cx="1122.0" cy="1122.0" r="9" fill="#f7b500" stroke="#c98200"/><circle cx="1122.0" cy="1122.0" r="4" fill="#4a2b0b"/>
+<rect x="1110.0" y="1140.0" width="150.0" height="60.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="1115.0" y="1150.0" width="40" height="40" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="1135.0,1153.0 1141.0,1164.0 1152.0,1170.0 1141.0,1176.0 1135.0,1187.0 1129.0,1176.0 1118.0,1170.0 1129.0,1164.0" fill="#e5338a"/>
+<circle cx="1135.0" cy="1170.0" r="4" fill="#fff"/>
+<rect x="1165.0" y="1150.0" width="40" height="40" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="1185.0,1153.0 1191.0,1164.0 1202.0,1170.0 1191.0,1176.0 1185.0,1187.0 1179.0,1176.0 1168.0,1170.0 1179.0,1164.0" fill="#e5338a"/>
+<circle cx="1185.0" cy="1170.0" r="4" fill="#fff"/>
+<rect x="1215.0" y="1150.0" width="40" height="40" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="1235.0,1153.0 1241.0,1164.0 1252.0,1170.0 1241.0,1176.0 1235.0,1187.0 1229.0,1176.0 1218.0,1170.0 1229.0,1164.0" fill="#e5338a"/>
+<circle cx="1235.0" cy="1170.0" r="4" fill="#fff"/>
+<line x1="570.0" y1="667.5" x2="570.0" y2="442.5" stroke="#888" stroke-width="3"/>
+<path d="M570.0,442.5 q22,10 30,0 q-6,40 -4,72 q-14,-6 -26,0 z" fill="#f59ac2" stroke="#444" stroke-width="1"/>
+<line x1="682.5" y1="667.5" x2="682.5" y2="442.5" stroke="#888" stroke-width="3"/>
+<path d="M682.5,442.5 q22,10 30,0 q-6,40 -4,72 q-14,-6 -26,0 z" fill="#b6e01e" stroke="#444" stroke-width="1"/>
+<line x1="795.0" y1="667.5" x2="795.0" y2="442.5" stroke="#888" stroke-width="3"/>
+<path d="M795.0,442.5 q22,10 30,0 q-6,40 -4,72 q-14,-6 -26,0 z" fill="#d7261e" stroke="#444" stroke-width="1"/>
+<line x1="907.5" y1="667.5" x2="907.5" y2="442.5" stroke="#888" stroke-width="3"/>
+<path d="M907.5,442.5 q22,10 30,0 q-6,40 -4,72 q-14,-6 -26,0 z" fill="#ffd21a" stroke="#444" stroke-width="1"/>
+<line x1="1020.0" y1="667.5" x2="1020.0" y2="442.5" stroke="#888" stroke-width="3"/>
+<path d="M1020.0,442.5 q22,10 30,0 q-6,40 -4,72 q-14,-6 -26,0 z" fill="#ff6a1a" stroke="#444" stroke-width="1"/>
+<circle cx="532.5" cy="637.5" r="30.0" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
+<circle cx="532.5" cy="637.5" r="22.5" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="532.5" cy="637.5" r="15.0" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="532.5" cy="637.5" r="7.5" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="539.1" y2="637.5" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="538.2157676649773" y2="640.8" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="535.8" y2="643.2157676649773" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="532.5" y2="644.1" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="529.2" y2="643.2157676649773" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="526.7842323350227" y2="640.8" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="525.9" y2="637.5" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="526.7842323350227" y2="634.2" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="529.2" y2="631.7842323350227" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="532.5" y2="630.9" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="535.8" y2="631.7842323350227" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="532.5" y1="637.5" x2="538.2157676649773" y2="634.2" stroke="#d8e4e0" stroke-width="1.5"/>
+<circle cx="607.5" cy="630.0" r="37.5" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
+<circle cx="607.5" cy="630.0" r="28.125" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="607.5" cy="630.0" r="18.75" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="607.5" cy="630.0" r="9.375" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="615.75" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="614.6447095812216" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="611.625" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="607.5" y2="638.25" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="603.375" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="600.3552904187784" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="599.25" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="600.3552904187784" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="603.375" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="607.5" y2="621.75" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="611.625" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="607.5" y1="630.0" x2="614.6447095812216" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<circle cx="690.0" cy="630.0" r="37.5" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
+<circle cx="690.0" cy="630.0" r="28.125" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="690.0" cy="630.0" r="18.75" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="690.0" cy="630.0" r="9.375" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="698.25" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="697.1447095812216" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="694.125" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="690.0" y2="638.25" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="685.875" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="682.8552904187784" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="681.75" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="682.8552904187784" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="685.875" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="690.0" y2="621.75" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="694.125" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="690.0" y1="630.0" x2="697.1447095812216" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<circle cx="900.0" cy="630.0" r="37.5" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
+<circle cx="900.0" cy="630.0" r="28.125" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="900.0" cy="630.0" r="18.75" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="900.0" cy="630.0" r="9.375" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="908.25" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="907.1447095812216" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="904.125" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="900.0" y2="638.25" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="895.875" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="892.8552904187784" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="891.75" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="892.8552904187784" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="895.875" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="900.0" y2="621.75" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="904.125" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="900.0" y1="630.0" x2="907.1447095812216" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<circle cx="982.5" cy="630.0" r="37.5" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
+<circle cx="982.5" cy="630.0" r="28.125" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="982.5" cy="630.0" r="18.75" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="982.5" cy="630.0" r="9.375" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="990.75" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="989.6447095812216" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="986.625" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="982.5" y2="638.25" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="978.375" y2="637.1447095812216" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="975.3552904187784" y2="634.125" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="974.25" y2="630.0" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="975.3552904187784" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="978.375" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="982.5" y2="621.75" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="986.625" y2="622.8552904187784" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="982.5" y1="630.0" x2="989.6447095812216" y2="625.875" stroke="#d8e4e0" stroke-width="1.5"/>
+<circle cx="1057.5" cy="637.5" r="30.0" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
+<circle cx="1057.5" cy="637.5" r="22.5" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="1057.5" cy="637.5" r="15.0" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<circle cx="1057.5" cy="637.5" r="7.5" fill="none" stroke="#9fb3ad" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1064.1" y2="637.5" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1063.2157676649772" y2="640.8" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1060.8" y2="643.2157676649773" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1057.5" y2="644.1" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1054.2" y2="643.2157676649773" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1051.7842323350228" y2="640.8" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1050.9" y2="637.5" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1051.7842323350228" y2="634.2" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1054.2" y2="631.7842323350227" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1057.5" y2="630.9" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1060.8" y2="631.7842323350227" stroke="#d8e4e0" stroke-width="1.5"/>
+<line x1="1057.5" y1="637.5" x2="1063.2157676649772" y2="634.2" stroke="#d8e4e0" stroke-width="1.5"/>
+<circle cx="795.0" cy="607.5" r="60.0" fill="#d7261e" stroke="#ffd400" stroke-width="5"/><circle cx="795.0" cy="607.5" r="45.0" fill="#fff5d6"/>
+<text x="795.0" y="617.5" font-family="DejaVu Sans" font-size="36" text-anchor="middle" fill="#d7261e" font-weight="normal">★</text>
+<text x="795.0" y="643.5" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#333" font-weight="bold">LOGO</text>
+<rect x="480.0" y="667.5" width="630.0" height="90.0" fill="#d7261e" stroke="#1f6fd1" stroke-width="4"/>
+<rect x="488.0" y="675.5" width="614.0" height="74.0" fill="none" stroke="#ffd400" stroke-width="2"/>
+<text x="795.0" y="703.5" font-family="DejaVu Sans" font-size="26" text-anchor="middle" fill="#ffd400" font-weight="bold">KHU TRƯNG BÀY</text>
+<text x="795.0" y="735.5" font-family="DejaVu Sans" font-size="18" text-anchor="middle" fill="#ffd400" font-weight="bold">SÁNG KIẾN, CẢI TIẾN, MÔ HÌNH HỌC CỤ HUẤN LUYỆN</text>
+<line x1="330" y1="1200" x2="330" y2="1303" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1260.0" y1="1200" x2="1260.0" y2="1303" stroke="#0a3d91" stroke-width="1"/>
+<line x1="330" y1="1295" x2="1260.0" y2="1295" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="795.0" y="1288.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">6200</text>
+<line x1="480.0" y1="1200" x2="480.0" y2="1258" stroke="#0a3d91" stroke-width="1"/>
+<line x1="330" y1="1250" x2="480.0" y2="1250" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="405.0" y="1243.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">1000</text>
+<line x1="1110.0" y1="1200" x2="1110.0" y2="1258" stroke="#0a3d91" stroke-width="1"/>
+<line x1="480.0" y1="1250" x2="1110.0" y2="1250" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="795.0" y="1243.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">4200 (thông thủy)</text>
+<line x1="1110.0" y1="1250" x2="1260.0" y2="1250" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1185.0" y="1243.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">1000</text>
+<line x1="1110.0" y1="667.5" x2="1110.0" y2="584.5" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1200.0" y1="660.0" x2="1200.0" y2="584.5" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1110.0" y1="592.5" x2="1200.0" y2="592.5" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1155.0" y="585.5" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">600</text>
+<line x1="330" y1="1140.0" x2="262" y2="1140.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="330" y1="1200" x2="262" y2="1200" stroke="#0a3d91" stroke-width="1"/>
+<line x1="270" y1="1140.0" x2="270" y2="1200" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="263.0" y="1170.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 263 1170.0)">400</text>
+<line x1="390.0" y1="660.0" x2="262" y2="660.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="270" y1="660.0" x2="270" y2="1140.0" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="263.0" y="900.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 263 900.0)">3200</text>
+<line x1="215" y1="660.0" x2="215" y2="1200" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="208.0" y="930.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 208 930.0)">3600 (H trụ)</text>
+<line x1="570.0" y1="442.5" x2="152" y2="442.5" stroke="#0a3d91" stroke-width="1"/>
+<line x1="160" y1="442.5" x2="160" y2="1200" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="153.0" y="821.2" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 153 821.25)">5050 (tổng cao)</text>
+<line x1="1110.0" y1="667.5" x2="1328.0" y2="667.5" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1110.0" y1="757.5" x2="1328.0" y2="757.5" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1320.0" y1="667.5" x2="1320.0" y2="757.5" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1313.0" y="712.5" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1313.0 712.5)">600</text>
+<line x1="1260.0" y1="1200" x2="1383.0" y2="1200" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1375.0" y1="757.5" x2="1375.0" y2="1200" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1368.0" y="978.8" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1368.0 978.75)">2950 (thông thủy)</text>
+<line x1="1320.0" y1="442.5" x2="1320.0" y2="667.5" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1313.0" y="555.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1313.0 555.0)">1500 cờ</text>
+<polyline points="795.0,547.5 1440.0,442.5 1690.0,442.5" fill="none" stroke="#444" stroke-width="1"/><circle cx="795.0" cy="547.5" r="3.5" fill="#444"/>
+<text x="1450.0" y="436.5" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Logo đơn vị Ø800</text>
+<polyline points="982.5,592.5 1440.0,510.0 1690.0,510.0" fill="none" stroke="#444" stroke-width="1"/><circle cx="982.5" cy="592.5" r="3.5" fill="#444"/>
+<text x="1450.0" y="504.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Trống đồng Ø500 (4 cái)</text>
+<polyline points="1072.5,622.5 1440.0,577.5000000000001 1690.0,577.5000000000001" fill="none" stroke="#444" stroke-width="1"/><circle cx="1072.5" cy="622.5" r="3.5" fill="#444"/>
+<text x="1450.0" y="571.5" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Trống đồng Ø400 (2 cái)</text>
+<polyline points="1020.0,472.5 1440.0,390.0000000000001 1690.0,390.0000000000001" fill="none" stroke="#444" stroke-width="1"/><circle cx="1020.0" cy="472.5" r="3.5" fill="#444"/>
+<text x="1450.0" y="384.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Cờ đuôi nheo (5 cột)</text>
+<polyline points="1162.5,900.0 1440.0,855.0 1690.0,855.0" fill="none" stroke="#444" stroke-width="1"/><circle cx="1162.5" cy="900.0" r="3.5" fill="#444"/>
+<text x="1450.0" y="849.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Trụ ốp alu, in decal</text>
+<polyline points="1170.0,1102.5 1440.0,1035.0 1690.0,1035.0" fill="none" stroke="#444" stroke-width="1"/><circle cx="1170.0" cy="1102.5" r="3.5" fill="#444"/>
+<text x="1450.0" y="1029.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Băng hoa hướng dương</text>
+<polyline points="1185.0,1170.0 1440.0,1117.5 1690.0,1117.5" fill="none" stroke="#444" stroke-width="1"/><circle cx="1185.0" cy="1170.0" r="3.5" fill="#444"/>
+<text x="1450.0" y="1111.5" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Bệ thổ cẩm h=400</text>
+<text x="795.0" y="1350.0" font-family="DejaVu Sans" font-size="24" text-anchor="middle" fill="#111" font-weight="bold">MẶT ĐỨNG CHÍNH</text>
+<text x="795.0" y="1376.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#555" font-weight="normal">TL 1:50</text>
+<rect x="1800.0" y="1140.0" width="60.0" height="60.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="1807.5" y="652.5" width="45.0" height="487.5" fill="#d7261e" stroke="#1f6fd1" stroke-width="3"/>
+<line x1="1807.5" y1="1110.0" x2="1852.5" y2="1110.0" stroke="#ffd" stroke-dasharray="6 4"/>
+<line x1="1807.5" y1="990.0" x2="1852.5" y2="990.0" stroke="#ffd" stroke-dasharray="6 4"/>
+<line x1="1807.5" y1="870.0" x2="1852.5" y2="870.0" stroke="#ffd" stroke-dasharray="6 4"/>
+<line x1="1807.5" y1="750.0" x2="1852.5" y2="750.0" stroke="#ffd" stroke-dasharray="6 4"/>
+<rect x="1822.5" y="667.5" width="15.0" height="90.0" fill="#b51c15" stroke="#222" stroke-dasharray="6 4"/>
+<rect x="1825.5" y="592.5" width="9.0" height="75.0" fill="#2f3d3a"/>
+<line x1="1740.0" y1="1200" x2="1920.0" y2="1200" stroke="#111" stroke-width="2.5"/><rect x="1740.0" y="1200" width="180.0" height="14" fill="url(#hatch)"/>
+<line x1="1807.5" y1="660.0" x2="1807.5" y2="622.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1852.5" y1="660.0" x2="1852.5" y2="622.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1807.5" y1="630.0" x2="1852.5" y2="630.0" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1830.0" y="623.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">300</text>
+<line x1="1800.0" y1="1200" x2="1800.0" y2="1258" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1860.0" y1="1200" x2="1860.0" y2="1258" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1800.0" y1="1250" x2="1860.0" y2="1250" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1830.0" y="1243.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">400</text>
+<text x="1830.0" y="1350.0" font-family="DejaVu Sans" font-size="24" text-anchor="middle" fill="#111" font-weight="bold">MẶT BÊN TRỤ</text>
+<text x="1830.0" y="1376.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#555" font-weight="normal">TL 1:50</text>
+<rect x="1960" y="560" width="150.0" height="60.0" fill="#cfe9f7" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="2740.0" y="560" width="150.0" height="60.0" fill="#cfe9f7" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="1960" y="567.5" width="150.0" height="45.0" fill="#d7261e" opacity=".85" stroke="#222"/>
+<rect x="2740.0" y="567.5" width="150.0" height="45.0" fill="#d7261e" opacity=".85" stroke="#222"/>
+<rect x="2110.0" y="582.5" width="630.0" height="15.0" fill="#b51c15" stroke="#222" stroke-dasharray="8 5"/>
+<rect x="2110.0" y="470.0" width="630.0" height="330.0" fill="#3aa64a" opacity=".18"/>
+<line x1="2425.0" y1="795.0" x2="2425.0" y2="500.0" stroke="#333" stroke-width="2" marker-end="url(#t)"/>
+<text x="2437.0" y="785.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" fill="#333" font-weight="normal">Lối vào</text>
+<text x="2437.0" y="512.5" font-family="DejaVu Sans" font-size="14" text-anchor="start" fill="#333" font-weight="normal">Vào khu trưng bày (nhà bạt)</text>
+<line x1="1960" y1="620.0" x2="1960" y2="708.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="2890.0" y1="620.0" x2="2890.0" y2="708.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1960" y1="700.0" x2="2890.0" y2="700.0" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="2425.0" y="693.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">6200</text>
+<line x1="2110.0" y1="620.0" x2="2110.0" y2="668.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="2740.0" y1="620.0" x2="2740.0" y2="668.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="2110.0" y1="660.0" x2="2740.0" y2="660.0" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="2425.0" y="653.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold">4200</text>
+<line x1="1960" y1="560" x2="1922" y2="560" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1960" y1="620.0" x2="1922" y2="620.0" stroke="#0a3d91" stroke-width="1"/>
+<line x1="1930" y1="560" x2="1930" y2="620.0" stroke="#0a3d91" stroke-width="1.4" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1923.0" y="590.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1923 590.0)">400</text>
+<text x="2425.0" y="880.0" font-family="DejaVu Sans" font-size="24" text-anchor="middle" fill="#111" font-weight="bold">MẶT BẰNG</text>
+<text x="2425.0" y="906.0" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#555" font-weight="normal">TL 1:50</text>
+<rect x="1330" y="1410" width="760" height="380" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="1350.0" y="1444.0" font-family="DejaVu Sans" font-size="19" text-anchor="start" fill="#111" font-weight="bold">GHI CHÚ VẬT LIỆU – KẾT CẤU</text>
+<text x="1354.0" y="1482.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">1. Khung trụ, băng rôn: sắt hộp 40×40×1.4, giằng 25×25 @ 600.</text>
+<text x="1354.0" y="1515.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">2. Mặt ốp: tấm alu / formex 5mm, dán decal in UV hoặc bạt Hiflex.</text>
+<text x="1354.0" y="1548.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">3. Chân trụ loe cong: uốn sắt hộp theo cung, ốp alu uốn.</text>
+<text x="1354.0" y="1581.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">4. Bệ thổ cẩm 1000×400×400: khung sắt, in họa tiết thổ cẩm.</text>
+<text x="1354.0" y="1614.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">5. Trống đồng: tấm formex cắt CNC Ø400 / Ø500, dày 10mm.</text>
+<text x="1354.0" y="1647.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">6. Logo Ø800 cắt CNC, gắn giữa đỉnh băng rôn.</text>
+<text x="1354.0" y="1680.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">7. Cột cờ đuôi nheo: ống inox Ø21, cao 1500 trên đỉnh băng rôn.</text>
+<text x="1354.0" y="1713.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">8. Chân trụ bắt bulông nở / chèn bao cát chống gió.</text>
+<text x="1354.0" y="1746.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#222" font-weight="normal">9. Kích thước ước lượng từ ảnh, kiểm tra lại tại hiện trường.</text>
+<rect x="2130" y="1410" width="760" height="380" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="2144.0" y="1441.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Công trình</text>
+<text x="2290.0" y="1441.0" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">Cổng khu trưng bày sáng kiến</text>
+<line x1="2130" y1="1457.5" x2="2890" y2="1457.5" stroke="#111"/>
+<text x="2144.0" y="1488.5" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Hạng mục</text>
+<text x="2290.0" y="1488.5" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">Cổng chào – 2 trụ, băng rôn</text>
+<line x1="2130" y1="1505.0" x2="2890" y2="1505.0" stroke="#111"/>
+<text x="2144.0" y="1536.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Nội dung</text>
+<text x="2290.0" y="1536.0" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">Mặt đứng · Mặt bên · Mặt bằng</text>
+<line x1="2130" y1="1552.5" x2="2890" y2="1552.5" stroke="#111"/>
+<text x="2144.0" y="1583.5" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Tỷ lệ</text>
+<text x="2290.0" y="1583.5" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">1:50</text>
+<line x1="2130" y1="1600.0" x2="2890" y2="1600.0" stroke="#111"/>
+<text x="2144.0" y="1631.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Đơn vị</text>
+<text x="2290.0" y="1631.0" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">mm</text>
+<line x1="2130" y1="1647.5" x2="2890" y2="1647.5" stroke="#111"/>
+<text x="2144.0" y="1678.5" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Khổ</text>
+<text x="2290.0" y="1678.5" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">A3 ngang</text>
+<line x1="2130" y1="1695.0" x2="2890" y2="1695.0" stroke="#111"/>
+<text x="2144.0" y="1726.0" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Ngày</text>
+<text x="2290.0" y="1726.0" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">19/12/2026</text>
+<line x1="2130" y1="1742.5" x2="2890" y2="1742.5" stroke="#111"/>
+<text x="2144.0" y="1773.5" font-family="DejaVu Sans" font-size="15.5" text-anchor="start" fill="#555" font-weight="normal">Tờ số</text>
+<text x="2290.0" y="1773.5" font-family="DejaVu Sans" font-size="16.5" text-anchor="start" fill="#111" font-weight="bold">01 / 01</text>
+<line x1="2278" y1="1410" x2="2278" y2="1790" stroke="#111"/>
+</svg>
