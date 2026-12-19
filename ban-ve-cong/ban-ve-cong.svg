@@ -4,56 +4,56 @@
 <rect x="15" y="15" width="2220" height="1270" fill="none" stroke="#111" stroke-width="3"/>
 <text x="1125.0" y="70.0" font-family="DejaVu Sans" font-size="30" text-anchor="middle" fill="#111" font-weight="bold">BẢN VẼ CỔNG KHU TRƯNG BÀY – ĐƠN VỊ: mm</text>
 <line x1="232.0" y1="1060.0" x2="1524.0" y2="1060.0" stroke="#111" stroke-width="2.5"/><rect x="232.0" y="1060.0" width="1292.0" height="14" fill="url(#hatch)"/>
-<polygon points="538.0,992.0 538.0,448.0 402.0,414.0 402.0,428.5 402.0,442.9 401.9,457.4 401.7,471.8 401.5,486.2 401.3,500.7 400.9,515.1 400.4,529.6 399.9,544.0 399.2,558.5 398.4,573.0 397.5,587.4 396.5,601.9 395.3,616.3 394.0,630.8 392.6,645.2 391.0,659.6 389.2,674.1 387.3,688.5 385.2,703.0 382.9,717.5 380.4,731.9 377.8,746.4 375.0,760.8 371.9,775.2 368.7,789.7 365.3,804.1 361.6,818.6 357.8,833.0 353.7,847.5 349.4,862.0 344.9,876.4 340.1,890.9 335.2,905.3 329.9,919.8 324.4,934.2 318.7,948.7 312.7,963.1 306.5,977.6 300.0,992.0" fill="url(#col)" stroke="#1f6fd1" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="538.0,1009.0 538.0,448.0 402.0,414.0 402.0,428.9 402.0,443.8 401.9,458.6 401.7,473.5 401.5,488.4 401.3,503.2 400.9,518.1 400.4,533.0 399.9,547.9 399.2,562.8 398.4,577.6 397.5,592.5 396.5,607.4 395.3,622.2 394.0,637.1 392.6,652.0 391.0,666.9 389.2,681.8 387.3,696.6 385.2,711.5 382.9,726.4 380.4,741.2 377.8,756.1 375.0,771.0 371.9,785.9 368.7,800.8 365.3,815.6 361.6,830.5 357.8,845.4 353.7,860.2 349.4,875.1 344.9,890.0 340.1,904.9 335.2,919.8 329.9,934.6 324.4,949.5 318.7,964.4 312.7,979.2 306.5,994.1 300.0,1009.0" fill="url(#col)" stroke="#1f6fd1" stroke-width="5" stroke-linejoin="round"/>
 <text x="470.0" y="548.5" font-family="DejaVu Sans" font-size="66" text-anchor="middle" fill="#ffd400" font-weight="bold">☭</text>
-<ellipse cx="466.6" cy="618.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
-<text x="466.6" y="623.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">TRUNG THÀNH</text>
-<ellipse cx="460.2" cy="720.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
-<text x="460.2" y="725.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">ĐOÀN KẾT</text>
-<ellipse cx="449.4" cy="822.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
-<text x="449.4" y="827.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">TỰ LỰC</text>
-<circle cx="339.1" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="339.1" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="357.8" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="357.8" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="376.5" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="376.5" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="395.2" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="395.2" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="413.9" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="413.9" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="432.6" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="432.6" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="451.3" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="451.3" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="470.0" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="470.0" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="488.7" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="488.7" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="507.4" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="507.4" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<rect x="368.0" y="992.0" width="170.0" height="68.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
-<rect x="374.3" y="1004.0" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
-<polygon points="396.3333333333333,1007.0 403.3333333333333,1019.0 415.3333333333333,1026.0 403.3333333333333,1033.0 396.3333333333333,1045.0 389.3333333333333,1033.0 377.3333333333333,1026.0 389.3333333333333,1019.0" fill="#e5338a"/><circle cx="396.3333333333333" cy="1026.0" r="4" fill="#fff"/>
-<rect x="431.0" y="1004.0" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
-<polygon points="453.0,1007.0 460.0,1019.0 472.0,1026.0 460.0,1033.0 453.0,1045.0 446.0,1033.0 434.0,1026.0 446.0,1019.0" fill="#e5338a"/><circle cx="453.0" cy="1026.0" r="4" fill="#fff"/>
-<rect x="487.7" y="1004.0" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
-<polygon points="509.66666666666663,1007.0 516.6666666666666,1019.0 528.6666666666666,1026.0 516.6666666666666,1033.0 509.66666666666663,1045.0 502.66666666666663,1033.0 490.66666666666663,1026.0 502.66666666666663,1019.0" fill="#e5338a"/><circle cx="509.66666666666663" cy="1026.0" r="4" fill="#fff"/>
-<polygon points="1218.0,992.0 1218.0,448.0 1354.0,414.0 1354.0,428.5 1354.0,442.9 1354.1,457.4 1354.3,471.8 1354.5,486.2 1354.7,500.7 1355.1,515.1 1355.6,529.6 1356.1,544.0 1356.8,558.5 1357.6,573.0 1358.5,587.4 1359.5,601.9 1360.7,616.3 1362.0,630.8 1363.4,645.2 1365.0,659.6 1366.8,674.1 1368.7,688.5 1370.8,703.0 1373.1,717.5 1375.6,731.9 1378.2,746.4 1381.0,760.8 1384.1,775.2 1387.3,789.7 1390.7,804.1 1394.4,818.6 1398.2,833.0 1402.3,847.5 1406.6,862.0 1411.1,876.4 1415.9,890.9 1420.8,905.3 1426.1,919.8 1431.6,934.2 1437.3,948.7 1443.3,963.1 1449.5,977.6 1456.0,992.0" fill="url(#col)" stroke="#1f6fd1" stroke-width="5" stroke-linejoin="round"/>
+<ellipse cx="466.8" cy="618.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="466.8" y="623.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">TRUNG THÀNH</text>
+<ellipse cx="460.9" cy="720.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="460.9" y="725.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">ĐOÀN KẾT</text>
+<ellipse cx="450.9" cy="822.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="450.9" y="827.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">TỰ LỰC</text>
+<circle cx="339.1" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="339.1" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="357.8" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="357.8" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="376.5" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="376.5" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="395.2" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="395.2" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="413.9" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="413.9" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="432.6" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="432.6" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="451.3" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="451.3" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="470.0" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="470.0" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="488.7" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="488.7" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="507.4" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="507.4" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<rect x="368.0" y="1009.0" width="170.0" height="51.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="374.3" y="1012.5" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="396.3333333333333,1015.5 403.3333333333333,1027.5 415.3333333333333,1034.5 403.3333333333333,1041.5 396.3333333333333,1053.5 389.3333333333333,1041.5 377.3333333333333,1034.5 389.3333333333333,1027.5" fill="#e5338a"/><circle cx="396.3333333333333" cy="1034.5" r="4" fill="#fff"/>
+<rect x="431.0" y="1012.5" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="453.0,1015.5 460.0,1027.5 472.0,1034.5 460.0,1041.5 453.0,1053.5 446.0,1041.5 434.0,1034.5 446.0,1027.5" fill="#e5338a"/><circle cx="453.0" cy="1034.5" r="4" fill="#fff"/>
+<rect x="487.7" y="1012.5" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="509.66666666666663,1015.5 516.6666666666666,1027.5 528.6666666666666,1034.5 516.6666666666666,1041.5 509.66666666666663,1053.5 502.66666666666663,1041.5 490.66666666666663,1034.5 502.66666666666663,1027.5" fill="#e5338a"/><circle cx="509.66666666666663" cy="1034.5" r="4" fill="#fff"/>
+<polygon points="1218.0,1009.0 1218.0,448.0 1354.0,414.0 1354.0,428.9 1354.0,443.8 1354.1,458.6 1354.3,473.5 1354.5,488.4 1354.7,503.2 1355.1,518.1 1355.6,533.0 1356.1,547.9 1356.8,562.8 1357.6,577.6 1358.5,592.5 1359.5,607.4 1360.7,622.2 1362.0,637.1 1363.4,652.0 1365.0,666.9 1366.8,681.8 1368.7,696.6 1370.8,711.5 1373.1,726.4 1375.6,741.2 1378.2,756.1 1381.0,771.0 1384.1,785.9 1387.3,800.8 1390.7,815.6 1394.4,830.5 1398.2,845.4 1402.3,860.2 1406.6,875.1 1411.1,890.0 1415.9,904.9 1420.8,919.8 1426.1,934.6 1431.6,949.5 1437.3,964.4 1443.3,979.2 1449.5,994.1 1456.0,1009.0" fill="url(#col)" stroke="#1f6fd1" stroke-width="5" stroke-linejoin="round"/>
 <text x="1286.0" y="550.5" font-family="DejaVu Sans" font-size="76" text-anchor="middle" fill="#ffd400" font-weight="normal">★</text>
-<ellipse cx="1289.4" cy="618.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
-<text x="1289.4" y="623.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">SÁNG TẠO</text>
-<ellipse cx="1295.8" cy="720.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
-<text x="1295.8" y="725.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">TINH NHUỆ</text>
-<ellipse cx="1306.6" cy="822.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
-<text x="1306.6" y="827.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">QUYẾT THẮNG</text>
-<circle cx="1416.9" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1416.9" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="1398.2" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1398.2" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="1379.5" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1379.5" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="1360.8" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1360.8" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="1342.1" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1342.1" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="1323.4" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1323.4" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="1304.7" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1304.7" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="1286.0" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1286.0" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<circle cx="1267.3" cy="952.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1267.3" cy="952.9" r="4.5" fill="#4a2b0b"/>
-<circle cx="1248.6" cy="975.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1248.6" cy="975.0" r="4.5" fill="#4a2b0b"/>
-<rect x="1218.0" y="992.0" width="170.0" height="68.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
-<rect x="1224.3" y="1004.0" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
-<polygon points="1246.3333333333333,1007.0 1253.3333333333333,1019.0 1265.3333333333333,1026.0 1253.3333333333333,1033.0 1246.3333333333333,1045.0 1239.3333333333333,1033.0 1227.3333333333333,1026.0 1239.3333333333333,1019.0" fill="#e5338a"/><circle cx="1246.3333333333333" cy="1026.0" r="4" fill="#fff"/>
-<rect x="1281.0" y="1004.0" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
-<polygon points="1303.0,1007.0 1310.0,1019.0 1322.0,1026.0 1310.0,1033.0 1303.0,1045.0 1296.0,1033.0 1284.0,1026.0 1296.0,1019.0" fill="#e5338a"/><circle cx="1303.0" cy="1026.0" r="4" fill="#fff"/>
-<rect x="1337.7" y="1004.0" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
-<polygon points="1359.6666666666667,1007.0 1366.6666666666667,1019.0 1378.6666666666667,1026.0 1366.6666666666667,1033.0 1359.6666666666667,1045.0 1352.6666666666667,1033.0 1340.6666666666667,1026.0 1352.6666666666667,1019.0" fill="#e5338a"/><circle cx="1359.6666666666667" cy="1026.0" r="4" fill="#fff"/>
+<ellipse cx="1289.2" cy="618.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="1289.2" y="623.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">SÁNG TẠO</text>
+<ellipse cx="1295.1" cy="720.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="1295.1" y="725.0" font-family="DejaVu Sans" font-size="13.5" text-anchor="middle" fill="#ffd400" font-weight="bold">TINH NHUỆ</text>
+<ellipse cx="1305.1" cy="822.0" rx="56.1" ry="28.900000000000002" fill="#d7261e" stroke="#ffd400" stroke-width="3"/>
+<text x="1305.1" y="827.0" font-family="DejaVu Sans" font-size="12" text-anchor="middle" fill="#ffd400" font-weight="bold">QUYẾT THẮNG</text>
+<circle cx="1416.9" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1416.9" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="1398.2" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1398.2" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="1379.5" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1379.5" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="1360.8" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1360.8" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="1342.1" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1342.1" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="1323.4" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1323.4" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="1304.7" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1304.7" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="1286.0" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1286.0" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<circle cx="1267.3" cy="969.9" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1267.3" cy="969.9" r="4.5" fill="#4a2b0b"/>
+<circle cx="1248.6" cy="992.0" r="10" fill="#f7b500" stroke="#c98200"/><circle cx="1248.6" cy="992.0" r="4.5" fill="#4a2b0b"/>
+<rect x="1218.0" y="1009.0" width="170.0" height="51.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="1224.3" y="1012.5" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="1246.3333333333333,1015.5 1253.3333333333333,1027.5 1265.3333333333333,1034.5 1253.3333333333333,1041.5 1246.3333333333333,1053.5 1239.3333333333333,1041.5 1227.3333333333333,1034.5 1239.3333333333333,1027.5" fill="#e5338a"/><circle cx="1246.3333333333333" cy="1034.5" r="4" fill="#fff"/>
+<rect x="1281.0" y="1012.5" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="1303.0,1015.5 1310.0,1027.5 1322.0,1034.5 1310.0,1041.5 1303.0,1053.5 1296.0,1041.5 1284.0,1034.5 1296.0,1027.5" fill="#e5338a"/><circle cx="1303.0" cy="1034.5" r="4" fill="#fff"/>
+<rect x="1337.7" y="1012.5" width="44" height="44" fill="#ffd94a" stroke="#e5338a" stroke-width="2"/>
+<polygon points="1359.6666666666667,1015.5 1366.6666666666667,1027.5 1378.6666666666667,1034.5 1366.6666666666667,1041.5 1359.6666666666667,1053.5 1352.6666666666667,1041.5 1340.6666666666667,1034.5 1352.6666666666667,1027.5" fill="#e5338a"/><circle cx="1359.6666666666667" cy="1034.5" r="4" fill="#fff"/>
 <circle cx="699.5" cy="431.0" r="17.0" fill="#2f3d3a" stroke="#9fb3ad" stroke-width="3"/>
 <circle cx="699.5" cy="431.0" r="12.2" fill="none" stroke="#9fb3ad" stroke-width="1.3"/>
 <circle cx="699.5" cy="431.0" r="7.7" fill="none" stroke="#9fb3ad" stroke-width="1.3"/>
@@ -164,8 +164,8 @@
 <rect x="546.0" y="456.0" width="664.0" height="86.0" fill="none" stroke="#ffd400" stroke-width="2"/>
 <text x="878.0" y="490.0" font-family="DejaVu Sans" font-size="30" text-anchor="middle" fill="#ffd400" font-weight="bold">KHU TRƯNG BÀY</text>
 <text x="878.0" y="528.0" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffd400" font-weight="bold">SÁNG KIẾN, CẢI TIẾN, MÔ HÌNH HỌC CỤ HUẤN LUYỆN</text>
-<line x1="300.0" y1="996.0" x2="300.0" y2="1178.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1456.0" y1="996.0" x2="1456.0" y2="1178.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="300.0" y1="1013.0" x2="300.0" y2="1178.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1456.0" y1="1013.0" x2="1456.0" y2="1178.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="300.0" y1="1170.0" x2="1456.0" y2="1170.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
 <text x="878.0" y="1163.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold">6800</text>
 <line x1="538.0" y1="1064.0" x2="538.0" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
@@ -190,10 +190,10 @@
 <line x1="1354.0" y1="410.0" x2="1354.0" y2="361.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="1218.0" y1="369.0" x2="1354.0" y2="369.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
 <text x="1286.0" y="362.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold">800</text>
-<line x1="364.0" y1="992.0" x2="242.0" y2="992.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="364.0" y1="1009.0" x2="242.0" y2="1009.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="364.0" y1="1060.0" x2="242.0" y2="1060.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="250.0" y1="992.0" x2="250.0" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
-<text x="243.0" y="1026.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 243.0 1026.0)">400</text>
+<line x1="250.0" y1="1009.0" x2="250.0" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="243.0" y="1034.5" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 243.0 1034.5)">300</text>
 <line x1="398.0" y1="414.0" x2="187.0" y2="414.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="195.0" y1="414.0" x2="195.0" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
 <text x="188.0" y="737.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 188.0 737.0)">3800</text>
@@ -216,17 +216,17 @@
 <text x="1619.0" y="737.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1619.0 737.0)">3800</text>
 <text x="878.0" y="1235.0" font-family="DejaVu Sans" font-size="26" text-anchor="middle" fill="#111" font-weight="bold">MẶT ĐỨNG CHÍNH</text>
 <line x1="1711.0" y1="1060.0" x2="1949.0" y2="1060.0" stroke="#111" stroke-width="2.5"/><rect x="1711.0" y="1060.0" width="238.0" height="14" fill="url(#hatch)"/>
-<rect x="1804.5" y="992.0" width="51.0" height="68.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
-<rect x="1804.5" y="414.0" width="51.0" height="578.0" fill="#d7261e" stroke="#1f6fd1" stroke-width="4"/>
+<rect x="1804.5" y="1009.0" width="51.0" height="51.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="1804.5" y="414.0" width="51.0" height="595.0" fill="#d7261e" stroke="#1f6fd1" stroke-width="4"/>
 <line x1="1804.5" y1="448.0" x2="1855.5" y2="448.0" stroke="#ffd" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="1826.6" y="363.0" width="6.8" height="51.0" fill="#555"/>
 <line x1="1804.5" y1="1064.0" x2="1804.5" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="1855.5" y1="1064.0" x2="1855.5" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="1804.5" y1="1120.0" x2="1855.5" y2="1120.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
 <text x="1830.0" y="1113.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold">300</text>
-<line x1="1800.5" y1="992.0" x2="1746.5" y2="992.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1754.5" y1="992.0" x2="1754.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
-<text x="1747.5" y="1026.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1747.5 1026.0)">400</text>
+<line x1="1800.5" y1="1009.0" x2="1746.5" y2="1009.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1754.5" y1="1009.0" x2="1754.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1747.5" y="1034.5" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1747.5 1034.5)">300</text>
 <line x1="1800.5" y1="414.0" x2="1691.5" y2="414.0" stroke="#0a3d91" stroke-width="0.9"/>
 <line x1="1699.5" y1="414.0" x2="1699.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
 <text x="1692.5" y="737.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1692.5 737.0)">3800</text>

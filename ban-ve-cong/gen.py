@@ -6,7 +6,7 @@ FL=(W-C)/2                 # bề ngang phần loe chân trụ = 1.4
 TOPW=0.8                   # bề rộng đỉnh trụ
 HLO,HHI=3.6,3.8            # đỉnh thấp (phía trong), đỉnh cao (phía ngoài)
 BW=1.0                     # bề rộng chân (bệ) trụ
-E=0.4                      # cao bệ (giả định)
+E=0.3                      # cao bệ
 D=0.6                      # cao bảng giữa
 T=0.3                      # dày hộp
 bt=HLO; bb=HLO-D           # đỉnh / đáy bảng
@@ -107,7 +107,7 @@ dimh(X(FL-TOPW),X(FL),ytop,"800",[(X(FL-TOPW),Y(HHI)),(X(FL),Y(HLO))])
 dimh(X(W-FL),X(W-FL+TOPW),ytop,"800",[(X(W-FL),Y(HLO)),(X(W-FL+TOPW),Y(HHI))])
 # trái: chiều cao
 xl=X(0)-50
-dimv(Y(E),g,xl,"400",[(X(FL-BW),Y(E)),(X(FL-BW),g)])
+dimv(Y(E),g,xl,"300",[(X(FL-BW),Y(E)),(X(FL-BW),g)])
 dimv(Y(HHI),g,xl-55,"3800",[(X(FL-TOPW),Y(HHI))])
 dimv(Y(bt+0.5),g,xl-110,"4100",[(X(centers[3]),Y(bt+0.5))])
 # phải: bảng, thông thủy, đỉnh thấp
@@ -130,7 +130,7 @@ a(f'<line x1="{q1[0]:.1f}" y1="{Q(0,HLO)[1]:.1f}" x2="{q1[0]+T*S:.1f}" y2="{Q(0,
 q1=Q(-0.02,bt+0.5); a(f'<rect x="{q1[0]:.1f}" y="{q1[1]:.1f}" width="{0.04*S:.1f}" height="{(bt+0.5-HHI)*S:.1f}" fill="#555"/>')
 QX=lambda v:Q(v,0)[0]; QY=lambda v:Q(0,v)[1]
 dimh(QX(-T/2),QX(T/2),SY0+60,"300",[(QX(-T/2),SY0),(QX(T/2),SY0)])
-dimv(QY(E),SY0,QX(-T/2)-50,"400",[(QX(-T/2),QY(E))])
+dimv(QY(E),SY0,QX(-T/2)-50,"300",[(QX(-T/2),QY(E))])
 dimv(QY(HHI),SY0,QX(-T/2)-105,"3800",[(QX(-T/2),QY(HHI))])
 dimv(QY(bt+0.5),SY0,QX(T/2)+60,"4100",[(QX(0.02),QY(bt+0.5)),(QX(T/2),SY0)])
 text(SX0,g+175,"MẶT BÊN",26,weight="bold")
