@@ -215,24 +215,24 @@
 <line x1="1626.0" y1="414.0" x2="1626.0" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
 <text x="1619.0" y="737.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1619.0 737.0)">3800</text>
 <text x="878.0" y="1235.0" font-family="DejaVu Sans" font-size="26" text-anchor="middle" fill="#111" font-weight="bold">MẶT ĐỨNG CHÍNH</text>
-<line x1="1711.0" y1="1060.0" x2="1949.0" y2="1060.0" stroke="#111" stroke-width="2.5"/><rect x="1711.0" y="1060.0" width="238.0" height="14" fill="url(#hatch)"/>
-<rect x="1804.5" y="1009.0" width="51.0" height="51.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
-<rect x="1804.5" y="414.0" width="51.0" height="595.0" fill="#d7261e" stroke="#1f6fd1" stroke-width="4"/>
-<line x1="1804.5" y1="448.0" x2="1855.5" y2="448.0" stroke="#ffd" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="1826.6" y="363.0" width="6.8" height="51.0" fill="#555"/>
-<line x1="1804.5" y1="1064.0" x2="1804.5" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1855.5" y1="1064.0" x2="1855.5" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1804.5" y1="1120.0" x2="1855.5" y2="1120.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
-<text x="1830.0" y="1113.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold">300</text>
-<line x1="1800.5" y1="1009.0" x2="1746.5" y2="1009.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1754.5" y1="1009.0" x2="1754.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
-<text x="1747.5" y="1034.5" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1747.5 1034.5)">300</text>
-<line x1="1800.5" y1="414.0" x2="1691.5" y2="414.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1699.5" y1="414.0" x2="1699.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
-<text x="1692.5" y="737.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1692.5 737.0)">3800</text>
-<line x1="1837.4" y1="363.0" x2="1923.5" y2="363.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1859.5" y1="1060.0" x2="1923.5" y2="1060.0" stroke="#0a3d91" stroke-width="0.9"/>
-<line x1="1915.5" y1="363.0" x2="1915.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
-<text x="1908.5" y="711.5" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1908.5 711.5)">4100</text>
-<text x="1830.0" y="1235.0" font-family="DejaVu Sans" font-size="26" text-anchor="middle" fill="#111" font-weight="bold">MẶT BÊN</text>
+<line x1="1641.0" y1="1060.0" x2="1879.0" y2="1060.0" stroke="#111" stroke-width="2.5"/><rect x="1641.0" y="1060.0" width="238.0" height="14" fill="url(#hatch)"/>
+<rect x="1734.5" y="1009.0" width="51.0" height="51.0" fill="#1aa0d8" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="1734.5" y="414.0" width="51.0" height="595.0" fill="#d7261e" stroke="#1f6fd1" stroke-width="4"/>
+<line x1="1734.5" y1="448.0" x2="1785.5" y2="448.0" stroke="#ffd" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="1756.6" y="363.0" width="6.8" height="51.0" fill="#555"/>
+<line x1="1734.5" y1="1064.0" x2="1734.5" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1785.5" y1="1064.0" x2="1785.5" y2="1128.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1734.5" y1="1120.0" x2="1785.5" y2="1120.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1760.0" y="1113.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold">300</text>
+<line x1="1730.5" y1="1009.0" x2="1681.5" y2="1009.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1689.5" y1="1009.0" x2="1689.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1682.5" y="1034.5" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1682.5 1034.5)">300</text>
+<line x1="1789.5" y1="414.0" x2="1848.5" y2="414.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1840.5" y1="414.0" x2="1840.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1833.5" y="737.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1833.5 737.0)">3800</text>
+<line x1="1767.4" y1="363.0" x2="1903.5" y2="363.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1789.5" y1="1060.0" x2="1903.5" y2="1060.0" stroke="#0a3d91" stroke-width="0.9"/>
+<line x1="1895.5" y1="363.0" x2="1895.5" y2="1060.0" stroke="#0a3d91" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>
+<text x="1888.5" y="711.5" font-family="DejaVu Sans" font-size="17" text-anchor="middle" fill="#0a3d91" font-weight="bold" transform="rotate(-90 1888.5 711.5)">4100</text>
+<text x="1760.0" y="1235.0" font-family="DejaVu Sans" font-size="26" text-anchor="middle" fill="#111" font-weight="bold">MẶT BÊN</text>
 </svg>

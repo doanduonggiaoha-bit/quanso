@@ -120,7 +120,7 @@ dimv(Y(HHI),g,xr+120,"3800")
 text((X(0)+X(W))/2,g+175,"MẶT ĐỨNG CHÍNH",26,weight="bold")
 
 # ================= MẶT BÊN =================
-SX0,SY0=1830,FY0
+SX0,SY0=1760,FY0
 def Q(x,y): return P(x,y,X0=SX0,Y0=SY0)
 ground(Q(-0.7,0)[0],Q(0.7,0)[0],SY0)
 q1=Q(-T/2,E); a(f'<rect x="{q1[0]:.1f}" y="{q1[1]:.1f}" width="{T*S}" height="{E*S}" fill="#1aa0d8" stroke="{BLUE}" stroke-width="2"/>')
@@ -130,9 +130,9 @@ a(f'<line x1="{q1[0]:.1f}" y1="{Q(0,HLO)[1]:.1f}" x2="{q1[0]+T*S:.1f}" y2="{Q(0,
 q1=Q(-0.02,bt+0.5); a(f'<rect x="{q1[0]:.1f}" y="{q1[1]:.1f}" width="{0.04*S:.1f}" height="{(bt+0.5-HHI)*S:.1f}" fill="#555"/>')
 QX=lambda v:Q(v,0)[0]; QY=lambda v:Q(0,v)[1]
 dimh(QX(-T/2),QX(T/2),SY0+60,"300",[(QX(-T/2),SY0),(QX(T/2),SY0)])
-dimv(QY(E),SY0,QX(-T/2)-50,"300",[(QX(-T/2),QY(E))])
-dimv(QY(HHI),SY0,QX(-T/2)-105,"3800",[(QX(-T/2),QY(HHI))])
-dimv(QY(bt+0.5),SY0,QX(T/2)+60,"4100",[(QX(0.02),QY(bt+0.5)),(QX(T/2),SY0)])
+dimv(QY(E),SY0,QX(-T/2)-45,"300",[(QX(-T/2),QY(E))])
+dimv(QY(HHI),SY0,QX(T/2)+55,"3800",[(QX(T/2),QY(HHI))])
+dimv(QY(bt+0.5),SY0,QX(T/2)+110,"4100",[(QX(0.02),QY(bt+0.5)),(QX(T/2),SY0)])
 text(SX0,g+175,"MẶT BÊN",26,weight="bold")
 a('</svg>')
 open('/home/user/quanso/ban-ve-cong/ban-ve-cong.svg','w').write("\n".join(out))
