@@ -20,11 +20,14 @@ def text(x,y,t,size=18,anchor="middle",fill="#111",weight="normal",rot=None):
     r=f' transform="rotate({rot} {x:.1f} {y:.1f})"' if rot is not None else ""
     a(f'<text x="{x:.1f}" y="{y:.1f}" font-family="DejaVu Sans" font-size="{size}" text-anchor="{anchor}" fill="{fill}" font-weight="{weight}"{r}>{t}</text>')
 def ext(x1,y1,x2,y2): a(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{DIM}" stroke-width="0.9"/>')
+def cm(l): return str(int(l)//10) if l.isdigit() else l
 def dimh(xa,xb,y,label,refs=()):
+    label=cm(label)
     for xx,yy in refs: ext(xx,yy+(4 if y>yy else -4),xx,y+(8 if y>yy else -8))
     a(f'<line x1="{xa:.1f}" y1="{y:.1f}" x2="{xb:.1f}" y2="{y:.1f}" stroke="{DIM}" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>')
     text((xa+xb)/2,y-7,label,17,fill=DIM,weight="bold")
 def dimv(ya,yb,x,label,refs=()):
+    label=cm(label)
     for xx,yy in refs: ext(xx+(4 if x>xx else -4),yy,x+(8 if x>xx else -8),yy)
     a(f'<line x1="{x:.1f}" y1="{ya:.1f}" x2="{x:.1f}" y2="{yb:.1f}" stroke="{DIM}" stroke-width="1.3" marker-start="url(#t)" marker-end="url(#t)"/>')
     text(x-7,(ya+yb)/2,label,17,fill=DIM,weight="bold",rot=-90)
@@ -36,7 +39,7 @@ a('<defs><marker id="t" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="12" m
   '<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#777" stroke-width="1"/></pattern></defs>')
 a(f'<rect width="{CW}" height="{CH}" fill="#fff"/>')
 a(f'<rect x="15" y="15" width="{CW-30}" height="{CH-30}" fill="none" stroke="#111" stroke-width="3"/>')
-text(CW/2,70,"BẢN VẼ CỔNG KHU TRƯNG BÀY – ĐƠN VỊ: mm",30,weight="bold")
+text(CW/2,70,"BẢN VẼ CỔNG KHU TRƯNG BÀY – ĐƠN VỊ: cm",30,weight="bold")
 
 def ground(x1,x2,y):
     a(f'<line x1="{x1:.1f}" y1="{y:.1f}" x2="{x2:.1f}" y2="{y:.1f}" stroke="#111" stroke-width="2.5"/><rect x="{x1:.1f}" y="{y:.1f}" width="{x2-x1:.1f}" height="14" fill="url(#hatch)"/>')
@@ -87,7 +90,7 @@ for i,d in enumerate(CIR):
         for rr in (0.72,0.45): a(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r*rr:.1f}" fill="none" stroke="#9fb3ad" stroke-width="1.3"/>')
         for k in range(12):
             an=k*math.pi/6; a(f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{cx+r*0.25*math.cos(an):.1f}" y2="{cy+r*0.25*math.sin(an):.1f}" stroke="#d8e4e0" stroke-width="1.3"/>')
-    text(cx,P(0,bt+0.5)[1]-14-(0 if i%2 else 26),f"Ø{int(d*1000)}",15,fill=DIM,weight="bold")
+    text(cx,P(0,bt+0.5)[1]-14-(0 if i%2 else 26),f"Ø{round(d*100)}",15,fill=DIM,weight="bold")
     ext(cx,P(0,bt+d)[1]-4,cx,P(0,bt+0.5)[1]-10-(0 if i%2 else 26))
 # bảng giữa
 p1=P(FL,bt); p2=P(W-FL,bb)
@@ -135,4 +138,21 @@ dimv(QY(HHI),SY0,QX(T/2)+55,"3800",[(QX(T/2),QY(HHI))])
 dimv(QY(bt+0.5),SY0,QX(T/2)+110,"4100",[(QX(0.02),QY(bt+0.5)),(QX(T/2),SY0)])
 text(SX0,g+175,"MẶT BÊN",26,weight="bold")
 a('</svg>')
-open('/home/user/quanso/ban-ve-cong/ban-ve-cong.svg','w').write("\n".join(out))
+import re
+svg="\n".join(out)
+def mono(m):
+    tag=m.group(0)
+    if tag.startswith('<text'):
+        return re.sub(r'fill="#[0-9a-fA-F]+"','fill="#000"',tag)
+    if 'patternTransform' in tag or tag.startswith('<line x1="0" y1="0" x2="0" y2="10"'): return tag
+    tag=tag.replace('fill="url(#col)"','fill="#fff"')
+    had_fill=re.search(r'fill="#(?!fff")[0-9a-fA-F]+"',tag) and not tag.startswith('<rect width=')
+    tag=re.sub(r'stroke="#[0-9a-fA-F]+"','stroke="#000"',tag)
+    tag=re.sub(r'stroke-width="(5|4)"','stroke-width="2.5"',tag)
+    if had_fill and not tag.startswith('<line'):
+        tag=re.sub(r'fill="#[0-9a-fA-F]+"','fill="#fff"',tag)
+        if 'stroke=' not in tag: tag=tag.replace('/>',' stroke="#000" stroke-width="1.2"/>',1)
+    return tag
+svg=re.sub(r'<(text|rect|circle|ellipse|polygon|path|line|polyline)\b[^>]*>',mono,svg)
+svg=svg.replace('stroke="#0a3d91"','stroke="#000"')
+open('/home/user/quanso/ban-ve-cong/ban-ve-cong.svg','w').write(svg)
