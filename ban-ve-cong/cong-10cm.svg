@@ -1,0 +1,399 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1414" height="2000" viewBox="0 0 1414 2000">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z"/></marker></defs>
+<rect width="1414" height="2000" fill="#fff"/><rect x="12" y="12" width="1390" height="1976" fill="none" stroke="#000" stroke-width="3"/>
+<text x="707.0" y="62.0" font-family="DejaVu Sans" font-size="30" text-anchor="middle" font-weight="bold">KÍCH THƯỚC ĐƯỜNG CONG TRỤ – MỖI 10 cm (ĐƠN VỊ: cm)</text>
+<text x="707.0" y="98.0" font-family="DejaVu Sans" font-size="18" text-anchor="middle" font-weight="normal">Đo ngang từ mép trong thanh B ra đường cong. Mốc 0 = chân thanh B (chỗ đáy rộng 140, cao độ 30).</text>
+<text x="707.0" y="124.0" font-family="DejaVu Sans" font-size="18" text-anchor="middle" font-weight="normal">Trụ trái nhìn từ trước; trụ phải lật ngược lại. Kích thước phủ bì – dùng để cắt bạt / phóng mẫu.</text>
+<polyline points="116.0,1840.0 136.2,1794.0 155.1,1748.0 173.5,1702.0 190.5,1656.0 207.1,1610.0 222.7,1564.0 237.4,1518.0 251.2,1472.0 264.6,1426.0 277.0,1380.0 288.5,1334.0 299.5,1288.0 309.7,1242.0 318.9,1196.0 327.6,1150.0 335.4,1104.0 343.2,1058.0 349.7,1012.0 356.1,966.0 361.6,920.0 366.7,874.0 370.8,828.0 375.0,782.0 378.2,736.0 381.4,690.0 383.7,644.0 386.0,598.0 387.9,552.0 389.2,506.0 390.2,460.0 391.1,414.0 391.5,368.0 392.0,322.0 392.0,230.0" fill="none" stroke="#000" stroke-width="4"/>
+<line x1="760.0" y1="1840.0" x2="760.0" y2="322.0" stroke="#000" stroke-width="4" />
+<line x1="116.0" y1="1840.0" x2="760.0" y2="1840.0" stroke="#000" stroke-width="4" />
+<line x1="392.0" y1="230.0" x2="760.0" y2="322.0" stroke="#000" stroke-width="4" />
+<text x="782.0" y="1081.0" font-family="DejaVu Sans" font-size="20" text-anchor="middle" font-weight="bold" transform="rotate(90 782.0 1081.0)">MÉP TRONG THANH B</text>
+<text x="438.0" y="1872.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">140 (đáy, thanh A) – mốc 0</text>
+<circle cx="116.0" cy="1840.0" r="4"/>
+<text x="106.0" y="1846.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">140,0</text>
+<line x1="820.0" y1="1840.0" x2="832.0" y2="1840.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1846.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">0</text>
+<line x1="136.2" y1="1794.0" x2="760.0" y2="1794.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="136.2" cy="1794.0" r="4"/>
+<text x="126.2" y="1800.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">135,6</text>
+<line x1="820.0" y1="1794.0" x2="832.0" y2="1794.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1800.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">10</text>
+<line x1="155.1" y1="1748.0" x2="760.0" y2="1748.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="155.1" cy="1748.0" r="4"/>
+<text x="145.1" y="1754.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">131,5</text>
+<line x1="820.0" y1="1748.0" x2="832.0" y2="1748.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1754.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">20</text>
+<line x1="173.5" y1="1702.0" x2="760.0" y2="1702.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="173.5" cy="1702.0" r="4"/>
+<text x="163.5" y="1708.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">127,5</text>
+<line x1="820.0" y1="1702.0" x2="832.0" y2="1702.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1708.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">30</text>
+<line x1="190.5" y1="1656.0" x2="760.0" y2="1656.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="190.5" cy="1656.0" r="4"/>
+<text x="180.5" y="1662.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">123,8</text>
+<line x1="820.0" y1="1656.0" x2="832.0" y2="1656.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1662.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">40</text>
+<line x1="207.1" y1="1610.0" x2="760.0" y2="1610.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="207.1" cy="1610.0" r="4"/>
+<text x="197.1" y="1616.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">120,2</text>
+<line x1="820.0" y1="1610.0" x2="832.0" y2="1610.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1616.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">50</text>
+<line x1="222.7" y1="1564.0" x2="760.0" y2="1564.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="222.7" cy="1564.0" r="4"/>
+<text x="212.7" y="1570.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">116,8</text>
+<line x1="820.0" y1="1564.0" x2="832.0" y2="1564.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1570.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">60</text>
+<line x1="237.4" y1="1518.0" x2="760.0" y2="1518.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="237.4" cy="1518.0" r="4"/>
+<text x="227.4" y="1524.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">113,6</text>
+<line x1="820.0" y1="1518.0" x2="832.0" y2="1518.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1524.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">70</text>
+<line x1="251.2" y1="1472.0" x2="760.0" y2="1472.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="251.2" cy="1472.0" r="4"/>
+<text x="241.2" y="1478.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">110,6</text>
+<line x1="820.0" y1="1472.0" x2="832.0" y2="1472.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1478.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">80</text>
+<line x1="264.6" y1="1426.0" x2="760.0" y2="1426.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="264.6" cy="1426.0" r="4"/>
+<text x="254.6" y="1432.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">107,7</text>
+<line x1="820.0" y1="1426.0" x2="832.0" y2="1426.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1432.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">90</text>
+<line x1="277.0" y1="1380.0" x2="760.0" y2="1380.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="277.0" cy="1380.0" r="4"/>
+<text x="267.0" y="1386.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">105,0</text>
+<line x1="820.0" y1="1380.0" x2="832.0" y2="1380.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1386.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">100</text>
+<line x1="288.5" y1="1334.0" x2="760.0" y2="1334.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="288.5" cy="1334.0" r="4"/>
+<text x="278.5" y="1340.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">102,5</text>
+<line x1="820.0" y1="1334.0" x2="832.0" y2="1334.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1340.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">110</text>
+<line x1="299.5" y1="1288.0" x2="760.0" y2="1288.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="299.5" cy="1288.0" r="4"/>
+<text x="289.5" y="1294.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">100,1</text>
+<line x1="820.0" y1="1288.0" x2="832.0" y2="1288.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1294.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">120</text>
+<line x1="309.7" y1="1242.0" x2="760.0" y2="1242.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="309.7" cy="1242.0" r="4"/>
+<text x="299.7" y="1248.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">97,9</text>
+<line x1="820.0" y1="1242.0" x2="832.0" y2="1242.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1248.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">130</text>
+<line x1="318.9" y1="1196.0" x2="760.0" y2="1196.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="318.9" cy="1196.0" r="4"/>
+<text x="308.9" y="1202.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">95,9</text>
+<line x1="820.0" y1="1196.0" x2="832.0" y2="1196.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1202.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">140</text>
+<line x1="327.6" y1="1150.0" x2="760.0" y2="1150.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="327.6" cy="1150.0" r="4"/>
+<text x="317.6" y="1156.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">94,0</text>
+<line x1="820.0" y1="1150.0" x2="832.0" y2="1150.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1156.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">150</text>
+<line x1="335.4" y1="1104.0" x2="760.0" y2="1104.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="335.4" cy="1104.0" r="4"/>
+<text x="325.4" y="1110.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">92,3</text>
+<line x1="820.0" y1="1104.0" x2="832.0" y2="1104.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1110.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">160</text>
+<line x1="343.2" y1="1058.0" x2="760.0" y2="1058.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="343.2" cy="1058.0" r="4"/>
+<text x="333.2" y="1064.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">90,6</text>
+<line x1="820.0" y1="1058.0" x2="832.0" y2="1058.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1064.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">170</text>
+<line x1="349.7" y1="1012.0" x2="760.0" y2="1012.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="349.7" cy="1012.0" r="4"/>
+<text x="339.7" y="1018.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">89,2</text>
+<line x1="820.0" y1="1012.0" x2="832.0" y2="1012.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="1018.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">180</text>
+<line x1="356.1" y1="966.0" x2="760.0" y2="966.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="356.1" cy="966.0" r="4"/>
+<text x="346.1" y="972.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">87,8</text>
+<line x1="820.0" y1="966.0" x2="832.0" y2="966.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="972.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">190</text>
+<line x1="361.6" y1="920.0" x2="760.0" y2="920.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="361.6" cy="920.0" r="4"/>
+<text x="351.6" y="926.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">86,6</text>
+<line x1="820.0" y1="920.0" x2="832.0" y2="920.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="926.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">200</text>
+<line x1="366.7" y1="874.0" x2="760.0" y2="874.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="366.7" cy="874.0" r="4"/>
+<text x="356.7" y="880.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">85,5</text>
+<line x1="820.0" y1="874.0" x2="832.0" y2="874.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="880.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">210</text>
+<line x1="370.8" y1="828.0" x2="760.0" y2="828.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="370.8" cy="828.0" r="4"/>
+<text x="360.8" y="834.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">84,6</text>
+<line x1="820.0" y1="828.0" x2="832.0" y2="828.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="834.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">220</text>
+<line x1="375.0" y1="782.0" x2="760.0" y2="782.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="375.0" cy="782.0" r="4"/>
+<text x="365.0" y="788.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">83,7</text>
+<line x1="820.0" y1="782.0" x2="832.0" y2="782.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="788.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">230</text>
+<line x1="378.2" y1="736.0" x2="760.0" y2="736.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="378.2" cy="736.0" r="4"/>
+<text x="368.2" y="742.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">83,0</text>
+<line x1="820.0" y1="736.0" x2="832.0" y2="736.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="742.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">240</text>
+<line x1="381.4" y1="690.0" x2="760.0" y2="690.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="381.4" cy="690.0" r="4"/>
+<text x="371.4" y="696.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">82,3</text>
+<line x1="820.0" y1="690.0" x2="832.0" y2="690.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="696.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">250</text>
+<line x1="383.7" y1="644.0" x2="760.0" y2="644.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="383.7" cy="644.0" r="4"/>
+<text x="373.7" y="650.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">81,8</text>
+<line x1="820.0" y1="644.0" x2="832.0" y2="644.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="650.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">260</text>
+<line x1="386.0" y1="598.0" x2="760.0" y2="598.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="386.0" cy="598.0" r="4"/>
+<text x="376.0" y="604.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">81,3</text>
+<line x1="820.0" y1="598.0" x2="832.0" y2="598.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="604.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">270</text>
+<line x1="387.9" y1="552.0" x2="760.0" y2="552.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="387.9" cy="552.0" r="4"/>
+<text x="377.9" y="558.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">80,9</text>
+<line x1="820.0" y1="552.0" x2="832.0" y2="552.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="558.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">280</text>
+<line x1="389.2" y1="506.0" x2="760.0" y2="506.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="389.2" cy="506.0" r="4"/>
+<text x="379.2" y="512.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">80,6</text>
+<line x1="820.0" y1="506.0" x2="832.0" y2="506.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="512.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">290</text>
+<line x1="390.2" y1="460.0" x2="760.0" y2="460.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="390.2" cy="460.0" r="4"/>
+<text x="380.2" y="466.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">80,4</text>
+<line x1="820.0" y1="460.0" x2="832.0" y2="460.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="466.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">300</text>
+<line x1="391.1" y1="414.0" x2="760.0" y2="414.0" stroke="#000" stroke-width="0.9" stroke-dasharray="4 4"/>
+<circle cx="391.1" cy="414.0" r="4"/>
+<text x="381.1" y="420.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">80,2</text>
+<line x1="820.0" y1="414.0" x2="832.0" y2="414.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="420.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">310</text>
+<line x1="391.5" y1="368.0" x2="760.0" y2="368.0" stroke="#000" stroke-width="0.9" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<circle cx="391.5" cy="368.0" r="4"/>
+<text x="381.5" y="374.0" font-family="DejaVu Sans" font-size="17" text-anchor="end" font-weight="bold">80,1</text>
+<line x1="820.0" y1="368.0" x2="832.0" y2="368.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="374.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">320</text>
+<circle cx="392.0" cy="322.0" r="4"/>
+<text x="382.0" y="328.0" font-family="DejaVu Sans" font-size="15" text-anchor="end" font-weight="normal">80,0</text>
+<line x1="820.0" y1="322.0" x2="832.0" y2="322.0" stroke="#000" stroke-width="1.2" />
+<text x="840.0" y="328.0" font-family="DejaVu Sans" font-size="15" text-anchor="start" font-weight="normal">330</text>
+<line x1="826.0" y1="1840.0" x2="826.0" y2="322.0" stroke="#000" stroke-width="1.2" />
+<text x="826.0" y="262.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" font-weight="bold">Từ chân B</text>
+<text x="826.0" y="284.0" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="normal">(cm)</text>
+<rect x="1000" y="256" width="90" height="44" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="1045.0" y="284.0" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="bold">Từ chân B</text>
+<rect x="1090" y="256" width="90" height="44" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="1135.0" y="284.0" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="bold">Cao độ</text>
+<rect x="1180" y="256" width="150" height="44" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="1255.0" y="284.0" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="bold">Rộng từ mép B</text>
+<rect x="1000" y="300" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="329.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">0</text>
+<rect x="1090" y="300" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="329.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">30</text>
+<rect x="1180" y="300" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="329.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">140,0</text>
+<rect x="1000" y="344" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="373.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">10</text>
+<rect x="1090" y="344" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="373.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">40</text>
+<rect x="1180" y="344" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="373.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">135,6</text>
+<rect x="1000" y="388" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="417.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">20</text>
+<rect x="1090" y="388" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="417.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">50</text>
+<rect x="1180" y="388" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="417.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">131,5</text>
+<rect x="1000" y="432" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="461.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">30</text>
+<rect x="1090" y="432" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="461.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">60</text>
+<rect x="1180" y="432" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="461.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">127,5</text>
+<rect x="1000" y="476" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="505.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">40</text>
+<rect x="1090" y="476" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="505.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">70</text>
+<rect x="1180" y="476" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="505.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">123,8</text>
+<rect x="1000" y="520" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="549.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">50</text>
+<rect x="1090" y="520" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="549.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">80</text>
+<rect x="1180" y="520" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="549.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">120,2</text>
+<rect x="1000" y="564" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="593.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">60</text>
+<rect x="1090" y="564" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="593.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">90</text>
+<rect x="1180" y="564" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="593.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">116,8</text>
+<rect x="1000" y="608" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="637.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">70</text>
+<rect x="1090" y="608" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="637.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">100</text>
+<rect x="1180" y="608" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="637.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">113,6</text>
+<rect x="1000" y="652" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="681.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">80</text>
+<rect x="1090" y="652" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="681.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">110</text>
+<rect x="1180" y="652" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="681.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">110,6</text>
+<rect x="1000" y="696" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="725.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">90</text>
+<rect x="1090" y="696" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="725.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">120</text>
+<rect x="1180" y="696" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="725.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">107,7</text>
+<rect x="1000" y="740" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="769.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">100</text>
+<rect x="1090" y="740" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="769.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">130</text>
+<rect x="1180" y="740" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="769.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">105,0</text>
+<rect x="1000" y="784" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="813.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">110</text>
+<rect x="1090" y="784" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="813.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">140</text>
+<rect x="1180" y="784" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="813.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">102,5</text>
+<rect x="1000" y="828" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="857.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">120</text>
+<rect x="1090" y="828" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="857.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">150</text>
+<rect x="1180" y="828" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="857.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">100,1</text>
+<rect x="1000" y="872" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="901.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">130</text>
+<rect x="1090" y="872" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="901.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">160</text>
+<rect x="1180" y="872" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="901.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">97,9</text>
+<rect x="1000" y="916" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="945.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">140</text>
+<rect x="1090" y="916" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="945.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">170</text>
+<rect x="1180" y="916" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="945.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">95,9</text>
+<rect x="1000" y="960" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="989.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">150</text>
+<rect x="1090" y="960" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="989.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">180</text>
+<rect x="1180" y="960" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="989.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">94,0</text>
+<rect x="1000" y="1004" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1033.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">160</text>
+<rect x="1090" y="1004" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1033.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">190</text>
+<rect x="1180" y="1004" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1033.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">92,3</text>
+<rect x="1000" y="1048" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1077.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">170</text>
+<rect x="1090" y="1048" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1077.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">200</text>
+<rect x="1180" y="1048" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1077.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">90,6</text>
+<rect x="1000" y="1092" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1121.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">180</text>
+<rect x="1090" y="1092" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1121.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">210</text>
+<rect x="1180" y="1092" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1121.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">89,2</text>
+<rect x="1000" y="1136" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1165.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">190</text>
+<rect x="1090" y="1136" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1165.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">220</text>
+<rect x="1180" y="1136" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1165.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">87,8</text>
+<rect x="1000" y="1180" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1209.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">200</text>
+<rect x="1090" y="1180" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1209.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">230</text>
+<rect x="1180" y="1180" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1209.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">86,6</text>
+<rect x="1000" y="1224" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1253.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">210</text>
+<rect x="1090" y="1224" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1253.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">240</text>
+<rect x="1180" y="1224" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1253.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">85,5</text>
+<rect x="1000" y="1268" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1297.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">220</text>
+<rect x="1090" y="1268" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1297.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">250</text>
+<rect x="1180" y="1268" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1297.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">84,6</text>
+<rect x="1000" y="1312" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1341.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">230</text>
+<rect x="1090" y="1312" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1341.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">260</text>
+<rect x="1180" y="1312" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1341.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">83,7</text>
+<rect x="1000" y="1356" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1385.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">240</text>
+<rect x="1090" y="1356" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1385.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">270</text>
+<rect x="1180" y="1356" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1385.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">83,0</text>
+<rect x="1000" y="1400" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1429.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">250</text>
+<rect x="1090" y="1400" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1429.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">280</text>
+<rect x="1180" y="1400" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1429.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">82,3</text>
+<rect x="1000" y="1444" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1473.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">260</text>
+<rect x="1090" y="1444" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1473.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">290</text>
+<rect x="1180" y="1444" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1473.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">81,8</text>
+<rect x="1000" y="1488" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1517.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">270</text>
+<rect x="1090" y="1488" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1517.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">300</text>
+<rect x="1180" y="1488" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1517.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">81,3</text>
+<rect x="1000" y="1532" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1561.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">280</text>
+<rect x="1090" y="1532" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1561.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">310</text>
+<rect x="1180" y="1532" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1561.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">80,9</text>
+<rect x="1000" y="1576" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1605.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">290</text>
+<rect x="1090" y="1576" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1605.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">320</text>
+<rect x="1180" y="1576" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1605.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">80,6</text>
+<rect x="1000" y="1620" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1649.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">300</text>
+<rect x="1090" y="1620" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1649.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">330</text>
+<rect x="1180" y="1620" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1649.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">80,4</text>
+<rect x="1000" y="1664" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1693.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">310</text>
+<rect x="1090" y="1664" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1693.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">340</text>
+<rect x="1180" y="1664" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1693.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">80,2</text>
+<rect x="1000" y="1708" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1737.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">320</text>
+<rect x="1090" y="1708" width="90" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1737.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">350</text>
+<rect x="1180" y="1708" width="150" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1737.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">80,1</text>
+<rect x="1000" y="1752" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1045.0" y="1781.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">330</text>
+<rect x="1090" y="1752" width="90" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1135.0" y="1781.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="normal">360</text>
+<rect x="1180" y="1752" width="150" height="44" fill="#f2f2f2" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="1781.0" font-family="DejaVu Sans" font-size="19" text-anchor="middle" font-weight="bold">80,0</text>
+<rect x="1000" y="1796" width="330" height="44" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1165.0" y="1825.0" font-family="DejaVu Sans" font-size="17" text-anchor="middle" font-weight="normal">330→350 (cao 360→380): rộng 80</text>
+<text x="40.0" y="1905.0" font-family="DejaVu Sans" font-size="16" text-anchor="start" font-weight="normal">• Kẻ đường mép trong (thanh B) thẳng đứng, đánh dấu mốc 0 ở chân B rồi cứ 10 cm một vạch đi lên.</text>
+<text x="40.0" y="1933.0" font-family="DejaVu Sans" font-size="16" text-anchor="start" font-weight="normal">• Tại mỗi vạch đo ngang ra đúng số trong bảng, chấm điểm, rồi dùng thước dẻo / thanh nhôm nối thành đường cong trơn.</text>
+<text x="40.0" y="1961.0" font-family="DejaVu Sans" font-size="16" text-anchor="start" font-weight="normal">• Đây là kích thước phủ bì khung thép. Bạt bắn ra mặt sau thì cộng thêm phần gấp mép (thường 3–5 cm) ở mép cong.</text>
+</svg>
