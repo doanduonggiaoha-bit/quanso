@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bảng đo đường cong trụ</title>
+<meta name="claude:search" content="Bảng điền kích thước đo thực tế đường cong của hai trụ cổng, mỗi 10 cm tính từ chân thanh B. Người dùng gõ số đo cho trụ trái và trụ phải, trang so với số thiết kế, tô màu chỗ lệch và vẽ lại đường cong ngay bên cạnh. Giống một phiếu đo hiện trường có biểu đồ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mut:light-dark(#666,#9a9a9a);--line:light-dark(#d4d4d4,#333);--red:#e4002b;--ok:light-dark(#127a3a,#4cc27a);--warn:light-dark(#b36b00,#f0a830);--fld:light-dark(#f4f4f4,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+header{border-top:8px solid var(--red);padding:20px 16px 8px;max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 8px;font-stretch:112%;font-weight:800}
+header p{margin:0;color:var(--mut);max-width:70ch}
+main{max-width:1240px;margin:auto;padding:12px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}#fig{order:-1}}
+table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:center}
+th{font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--bg)}
+td.d{font-weight:800;font-size:18px;font-stretch:112%}
+td.tk{color:var(--mut);font-variant-numeric:tabular-nums}
+input{width:100%;min-width:70px;font:16px Archivo,sans-serif;padding:8px;border:1px solid var(--line);border-radius:4px;background:var(--fld);color:var(--ink);text-align:center;min-height:44px}
+input:focus{outline:3px solid var(--red);outline-offset:-1px}
+.dv{font-size:13px;font-variant-numeric:tabular-nums;display:block;min-height:16px}
+.g{color:var(--ok)}.w{color:var(--warn)}.b{color:var(--red);font-weight:700}
+#fig{position:sticky;top:12px}
+@media(max-width:820px){#fig{position:static}}
+svg{width:100%;height:auto;max-height:76vh;display:block}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--red)}
+#st{font-size:14px;color:var(--mut)}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.key i{display:inline-block;width:22px;height:4px;vertical-align:middle;margin-right:6px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header>
+<h1>Bảng đo đường cong trụ</h1>
+<p>Đơn vị cm. Đo ngang từ mép trong thanh B ra mép ngoài khung cong, cứ 10 cm một số, mốc 0 là chân thanh B (chỗ đáy 140). Số lưu tự động khi gõ.</p>
+</header>
+<main>
+<section>
+<table><thead><tr><th>Từ chân B</th><th>Thiết kế</th><th>Trụ trái</th><th>Trụ phải</th></tr></thead><tbody id="tb"></tbody></table>
+</section>
+<section id="fig">
+<svg id="sv" viewBox="0 0 280 560" role="img" aria-label="Đường cong đo thực tế so với thiết kế"></svg>
+<div class="key"><span><i style="background:var(--mut)"></i>Thiết kế</span><span><i style="background:var(--red)"></i>Trụ trái</span><span><i style="background:#2b6fd6"></i>Trụ phải</span></div>
+<div class="bar"><button id="cp" type="button">Sao chép số đo</button><button id="clr" type="button">Xoá hết</button><span id="st">Đang mở…</span></div>
+<p class="key">Chữ dưới ô là chênh lệch so với thiết kế: xanh trong ±1 cm, cam ±1–3 cm, đỏ hơn 3 cm.</p>
+</section>
+</main>
+<div id="dlg" hidden style="position:fixed;inset:0;background:#0008;display:grid;place-items:center;padding:16px"><div style="background:var(--bg);padding:20px;border-radius:6px;max-width:360px"><p style="margin-top:0">Xoá toàn bộ số đã điền của cả hai trụ?</p><div class="bar"><button id="ok" type="button" style="border-color:var(--red);color:var(--red)">Xoá</button><button id="no" type="button">Huỷ</button></div></div></div>
+<script>
+{
+const D=[];for(let d=0;d<=350;d+=10)D.push(d);
+const tk=d=>{d=+d;const y=(30+d)/100,t=(3.8-y)/3.5;return d>330?80:Math.round((1.4-0.6*(1-t**2.6))*1000)/10};
+const S={L:{},R:{}};let db=null,ready=false,timer=null;
+const f=v=>v==null||v===''?'':String(v).replace('.',',');
+const num=s=>{s=String(s).trim().replace(',','.');if(s==='')return null;const n=+s;return isFinite(n)?n:NaN};
+const tb=document.getElementById('tb'),st=document.getElementById('st'),sv=document.getElementById('sv');
+tb.innerHTML=D.map(d=>`<tr><td class="d">${d}</td><td class="tk">${f(tk(d))}</td>`+['L','R'].map(k=>`<td><input id="${k}${d}" data-k="${k}" data-d="${d}" inputmode="decimal" autocomplete="off" aria-label="${k=='L'?'Trụ trái':'Trụ phải'} tại ${d} cm"><span class="dv" id="v${k}${d}"></span></td>`).join('')+'</tr>').join('');
+function dev(k,d){const e=document.getElementById('v'+k+d),v=S[k][d];if(v==null||isNaN(v)){e.textContent=v!=null&&isNaN(v)?'sai số':'';e.className='dv b';if(v==null)e.className='dv';return}
+ const x=Math.round((v-tk(d))*10)/10,a=Math.abs(x);e.textContent=(x>0?'+':'')+f(x);e.className='dv '+(a<=1?'g':a<=3?'w':'b')}
+function draw(){const sc=1.45,X0=250,Y0=540,P=(w,d)=>[(X0-w*sc).toFixed(1),(Y0-d*1.45).toFixed(1)];
+ const line=(arr,c,w,da='')=>arr.length>1?`<polyline points="${arr.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" ${da}/>`:'';
+ const tkp=D.map(d=>P(tk(d),d));let s=`<line x1="${X0}" y1="${Y0}" x2="${X0}" y2="${Y0-330*1.45}" stroke="currentColor" stroke-width="3"/><line x1="${P(140,0)[0]}" y1="${Y0}" x2="${X0}" y2="${Y0}" stroke="currentColor" stroke-width="3"/>`;
+ for(let d=0;d<=350;d+=50)s+=`<text x="${X0-6}" y="${Y0-d*1.45+4}" font-size="11" text-anchor="end" fill="currentColor" opacity=".6">${d}</text>`;
+ s+=line(tkp,'#888',2,'stroke-dasharray="6 4"');
+ for(const [k,c] of [['L','#e4002b'],['R','#2b6fd6']]){const pts=D.filter(d=>S[k][d]!=null&&!isNaN(S[k][d])).map(d=>P(S[k][d],d));s+=line(pts,c,3);s+=pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="${c}"/>`).join('')}
+ s+=`<text x="${X0-4}" y="${Y0-330*1.45-8}" font-size="12" text-anchor="end" fill="currentColor">mép trong thanh B</text>`;
+ sv.innerHTML=s;sv.style.color='var(--ink)'}
+function paint(){for(const k of ['L','R'])for(const d of D){const e=document.getElementById(k+d);if(document.activeElement!==e)e.value=f(S[k][d]);dev(k,d)}draw()}
+function local(){try{localStorage.setItem('bang-do-cong',JSON.stringify(S))}catch(e){}}
+function save(){local();if(!db||!ready)return;clearTimeout(timer);timer=setTimeout(async()=>{st.textContent='Đang lưu…';try{await db.doc('do/cong').set({L:S.L,R:S.R,t:Date.now()});st.textContent='Đã lưu'}catch(e){st.textContent='Chưa lưu được lên máy chủ (vẫn giữ trên máy này)'}},600)}
+tb.addEventListener('input',e=>{const i=e.target;if(!i.dataset.k)return;const v=num(i.value);if(v==null)delete S[i.dataset.k][i.dataset.d];else S[i.dataset.k][i.dataset.d]=v;dev(i.dataset.k,i.dataset.d);draw();save()});
+tb.addEventListener('keydown',e=>{if(e.key==='Enter'){const i=e.target,n=document.getElementById(i.dataset.k+(+i.dataset.d+10));if(n){e.preventDefault();n.focus()}}});
+document.getElementById('cp').addEventListener('click',async()=>{const t='Từ chân B | Trụ trái | Trụ phải\n'+D.map(d=>`${d} | ${f(S.L[d]??'')} | ${f(S.R[d]??'')}`).join('\n');try{await navigator.clipboard.writeText(t);st.textContent='Đã sao chép'}catch(e){st.textContent='Máy không cho sao chép'}});
+const dlg=document.getElementById('dlg');document.getElementById('clr').addEventListener('click',()=>dlg.hidden=false);document.getElementById('no').addEventListener('click',()=>dlg.hidden=true);
+document.getElementById('ok').addEventListener('click',()=>{S.L={};S.R={};dlg.hidden=true;paint();save()});
+try{const o=JSON.parse(localStorage.getItem('bang-do-cong')||'null');if(o){S.L=o.L||{};S.R=o.R||{}}}catch(e){}
+paint();
+(async()=>{const to=setTimeout(()=>{if(!ready)st.textContent='Chỉ lưu trên máy này'},10000);
+ db=await window.claude?.use?.('db');if(!db){clearTimeout(to);st.textContent='Chỉ lưu trên máy này';return}
+ try{const snap=await db.doc('do/cong').get();clearTimeout(to);if(snap.exists){const v=snap.data();const has=o=>o&&Object.keys(o).length;if(has(v.L)||has(v.R)){S.L={...(v.L||{})};S.R={...(v.R||{})};paint()}}ready=true;st.textContent='Đã kết nối – số lưu tự động';if(Object.keys(S.L).length||Object.keys(S.R).length)save()}catch(e){clearTimeout(to);st.textContent='Chỉ lưu trên máy này'}})();
+}
+</script>
+</body></html>
